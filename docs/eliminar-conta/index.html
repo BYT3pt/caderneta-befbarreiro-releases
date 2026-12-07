@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eliminar Conta e Dados — Caderneta Virtual BEF Barreiro</title>
+  <style>
+    :root {
+      --red: #D20A11;
+      --red-dark: #9B070C;
+      --cream: #FFF8EE;
+      --paper: #F4EAD8;
+      --ink: #1E120C;
+      --muted: #5A4B42;
+      --gold: #E8B030;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--red);
+      color: #fff;
+      padding: 28px 20px;
+      border-bottom: 4px solid var(--ink);
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 2px solid var(--ink);
+      margin-bottom: 10px;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      line-height: 1.2;
+    }
+    header p {
+      margin: 0;
+      opacity: .95;
+      font-size: 15px;
+    }
+    main {
+      padding: 24px 20px 48px;
+    }
+    .lang-bar {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .lang-btn {
+      border: 2px solid var(--ink);
+      background: #fff;
+      color: var(--ink);
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--red);
+      color: #fff;
+    }
+    .card {
+      background: #fff;
+      border: 2.5px solid var(--ink);
+      border-radius: 18px;
+      padding: 20px 22px;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 0 var(--ink);
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 20px;
+      color: var(--red);
+    }
+    .card ol, .card ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    .card li { margin-bottom: 6px; }
+    .warn {
+      background: #FFF0F0;
+      border-color: var(--red);
+    }
+    .pill {
+      display: inline-block;
+      background: var(--paper);
+      border: 1.5px solid var(--ink);
+      border-radius: 8px;
+      padding: 2px 8px;
+      font-weight: 700;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+    }
+    .email-box {
+      background: var(--paper);
+      border: 2px solid var(--ink);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    a { color: var(--red-dark); font-weight: 700; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 12px 20px 32px;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="badge">Escola de Futebol Benfica Barreiro · BYT3pt</div>
+      <h1>Caderneta Virtual BEF Barreiro</h1>
+      <p>Instruções de Eliminação de Conta e Dados / Account &amp; Data Deletion Instructions</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="lang-bar">
+      <button id="btn-pt" class="lang-btn active" onclick="setLang('pt')">Português (PT-PT)</button>
+      <button id="btn-en" class="lang-btn" onclick="setLang('en')">English (EN)</button>
+    </div>
+
+    <!-- PT-PT -->
+    <section id="sec-pt">
+      <div class="card">
+        <h2>1. Apagar a conta diretamente na aplicação (imediato)</h2>
+        <p>Podes eliminar permanentemente a tua conta e todos os teus dados diretamente na aplicação <strong>Caderneta Virtual BEF Barreiro</strong>:</p>
+        <ol>
+          <li>Abre a aplicação e inicia sessão com a tua conta Google.</li>
+          <li>Toca no botão de <strong>Perfil</strong> (ícone de pessoa no canto superior direito da secretária).</li>
+          <li>Desce até à secção <strong>Eliminar Conta e Dados</strong> e toca em <strong>Apagar Conta</strong>.</li>
+          <li>Lê o aviso de ação irreversível, escreve <span class="pill">APAGAR</span> no campo de confirmação e toca em <strong>Apagar Definitivamente</strong>.</li>
+          <li>Se o sistema solicitar, confirma a tua identidade Google para concluir a eliminação imediata.</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h2>2. Pedir eliminação se já não tiveres a aplicação instalada</h2>
+        <p>Caso já tenhas desinstalado a aplicação ou não consigas aceder à tua conta, podes pedir a eliminação total dos teus dados por email ou através do canal oficial do projeto:</p>
+        <div class="email-box">
+          <strong>Assunto:</strong> Pedido de Eliminação de Conta — Caderneta BEF Barreiro<br />
+          <strong>Email do programador (BYT3pt):</strong> <a href="mailto:privacidade@byt3.pt?subject=Pedido%20de%20Elimina%C3%A7%C3%A3o%20de%20Conta%20%E2%80%94%20Caderneta%20BEF%20Barreiro">privacidade@byt3.pt</a><br />
+          <strong>Canal alternativo GitHub:</strong> <a href="https://github.com/BYT3pt/caderneta-befbarreiro-releases/issues" target="_blank" rel="noopener">github.com/BYT3pt/caderneta-befbarreiro-releases/issues</a><br />
+          <strong>Inclui no pedido:</strong> o endereço de email Google utilizado para iniciar sessão na aplicação.<br />
+          <strong>Prazo de resposta:</strong> eliminação concluída até 7 dias úteis após confirmação da titularidade do email.
+        </div>
+      </div>
+
+      <div class="card warn">
+        <h2>3. Que dados são apagados e o que é mantido</h2>
+        <p><strong>Apagados imediatamente e de forma irreversível:</strong></p>
+        <ul>
+          <li>A tua conta de autenticação (<strong>Firebase Authentication / Google Sign-In</strong> associada à app).</li>
+          <li>O teu perfil de colecionador (<span class="pill">users/{uid}</span>), posição no Ranking e visibilidade na Comunidade.</li>
+          <li>Os teus dados privados (<span class="pill">users/{uid}/private</span>: email e token de notificações FCM).</li>
+          <li>Todos os registos da tua coleção de cromos, contadores de repetidos e agendamentos de calendário.</li>
+          <li>Todas as mensagens de chat enviadas por ti.</li>
+          <li>Todas as fotografias guardadas localmente no dispositivo (<span class="pill">filesDir/stickers_front</span> e <span class="pill">filesDir/stickers_back</span>), base de dados local (Room), preferências e cache.</li>
+        </ul>
+        <p><strong>Privacidade Zero-Leak:</strong> as fotografias dos cromos <strong>nunca</strong> são enviadas para servidores na nuvem — existem exclusivamente no armazenamento privado do teu telemóvel e são removidas na eliminação da conta ou ao desinstalar a app.</p>
+        <p><strong>Dados anonimizados para integridade do outro participante:</strong> em propostas de troca já existentes com outros colecionadores, quaisquer reservas ativas são canceladas/libertadas, os agendamentos são limpos e o teu nome é substituído por <span class="pill">Utilizador removido</span>, sem retenção de quaisquer dados pessoais identificáveis.</p>
+      </div>
+    </section>
+
+    <!-- EN -->
+    <section id="sec-en" class="hidden">
+      <div class="card">
+        <h2>1. Delete your account directly in the app (immediate)</h2>
+        <p>You can permanently delete your account and all associated data directly inside the <strong>Caderneta Virtual BEF Barreiro</strong> Android app:</p>
+        <ol>
+          <li>Open the app and sign in with your Google account.</li>
+          <li>Tap the <strong>Profile</strong> icon (top-right corner of the desk screen).</li>
+          <li>Scroll down to <strong>Eliminar Conta e Dados</strong> and tap <strong>Apagar Conta</strong>.</li>
+          <li>Read the irreversible warning, type <span class="pill">APAGAR</span> in the confirmation box, and tap <strong>Apagar Definitivamente</strong>.</li>
+          <li>If prompted, confirm your Google identity to finalize immediate deletion.</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h2>2. Request deletion without the app installed</h2>
+        <p>If you no longer have the app installed, you can request full account and data deletion by email:</p>
+        <div class="email-box">
+          <strong>Subject:</strong> Account Deletion Request — Caderneta BEF Barreiro<br />
+          <strong>Developer contact (BYT3pt):</strong> <a href="mailto:privacidade@byt3.pt?subject=Account%20Deletion%20Request%20%E2%80%94%20Caderneta%20BEF%20Barreiro">privacidade@byt3.pt</a><br />
+          <strong>Alternative GitHub channel:</strong> <a href="https://github.com/BYT3pt/caderneta-befbarreiro-releases/issues" target="_blank" rel="noopener">github.com/BYT3pt/caderneta-befbarreiro-releases/issues</a><br />
+          <strong>Please include:</strong> the Google email address used to sign in to the app.<br />
+          <strong>Processing time:</strong> completed within 7 business days after verifying email ownership.
+        </div>
+      </div>
+
+      <div class="card warn">
+        <h2>3. Data deleted vs. anonymized</h2>
+        <p><strong>Permanently deleted immediately:</strong></p>
+        <ul>
+          <li>Authentication account (Firebase Auth / Google Sign-In link for this app).</li>
+          <li>User profile (<span class="pill">users/{uid}</span>), Ranking entry, and Community visibility.</li>
+          <li>Private account data (<span class="pill">users/{uid}/private</span>: email address and FCM notification token).</li>
+          <li>Sticker collection progress, duplicate counts, and trade calendar schedules.</li>
+          <li>All chat messages authored by you.</li>
+          <li>All local photos (<span class="pill">filesDir/stickers_front</span> and <span class="pill">filesDir/stickers_back</span>), local Room database, preferences, and caches.</li>
+        </ul>
+        <p><strong>Zero-Leak Privacy:</strong> sticker photos are never uploaded to cloud servers; they remain strictly local on your device and are wiped upon account deletion or app uninstall.</p>
+        <p><strong>Anonymized records for counterparty integrity:</strong> open trades with other collectors are cancelled (releasing any reserved stickers), calendar schedules are cleared, and your display name is replaced with <span class="pill">Utilizador removido</span> with no personal data retained.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Caderneta Virtual BEF Barreiro · Package <code>com.benfica.caderneta</code> · Desenvolvido por BYT3pt
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('sec-pt').classList.toggle('hidden', lang !== 'pt');
+      document.getElementById('sec-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-pt').classList.toggle('active', lang === 'pt');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
+</html>
